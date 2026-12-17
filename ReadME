@@ -48,3 +48,13 @@ The spell data returned by the API is structured using the following hierarchy o
    ```bash
    git clone [https://github.com/SafiaNassiri/dnd-spell-fx.git](https://github.com/SafiaNassiri/dnd-spell-fx.git)
    cd dnd-spell-fx
+2.Open the project in your IDE (e.g., IntelliJ IDEA, Eclipse, or VS Code) and configure your JavaFX SDK library/module path.
+3. Run `DnDInterface.java`.
+
+## Known Issues
+FXML / Controller Linking: Linking the API logic directly to the GUI caused compilation errors and broke the controller binding in SpellsGUIController.java. Because of this, the API call and UI integration remain separated/incomplete in the current build.
+
+## Future Improvements
+- [ ] Decouple API fetching into a dedicated service class (e.g., SpellApiService.java) to prevent controller conflicts
+- [ ] Re-link parsed spell models cleanly to SpellsGUI.fxml controls
+- [ ] Add user-friendly error handling for failed network requests or missing spell fields
