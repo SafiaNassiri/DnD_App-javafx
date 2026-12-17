@@ -1,0 +1,92 @@
+.root {
+    -fx-background-color: #101319;
+    -fx-font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.spell-title,
+Text.spell-title {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-fill: #ffd86b;
+}
+
+.meta-card {
+    -fx-background-color: #232936;
+    -fx-background-radius: 8;
+    -fx-border-color: #3d475e;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-padding: 8 12;
+}
+
+.meta-label,
+Text.meta-label,
+.meta-card .meta-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-fill: #cbd5e1;
+}
+
+.meta-value,
+Text.meta-value,
+.meta-card .meta-value {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-fill: #ffffff;
+}
+
+.search-field {
+    -fx-background-color: #1e2430;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #94a3b8;
+    -fx-font-size: 13px;
+    -fx-background-radius: 6;
+    -fx-border-color: #475569;
+    -fx-border-width: 1;
+    -fx-border-radius: 6;
+    -fx-padding: 7 11;
+}
+
+.search-field:focused {
+    -fx-border-color: #ffd86b;
+}
+
+.find-button {
+    -fx-background-color: #a82c3e;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 7 16;
+}
+
+.find-button:hover {
+    -fx-background-color: #c4374c;
+}
+
+.find-button:pressed {
+    -fx-background-color: #7d1e2c;
+}
+
+.scroll-pane,
+.scroll-pane > .viewport,
+.desc-scroll,
+.desc-scroll > .viewport {
+    -fx-background-color: #1b202b;
+    -fx-background: #1b202b;
+}
+
+.desc-scroll {
+    -fx-border-color: #3d475e;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+}
+
+.desc-text,
+Text.desc-text {
+    -fx-font-size: 13px;
+    -fx-fill: #f1f5f9;
+}
